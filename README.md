@@ -98,9 +98,8 @@ The interactive Power BI dashboard is organized across **5 pages**:
 - `attrition.csv`
 - [`HR Analytics.sql`](./HR%20Analytics.sql)
 - [`HR Analytics.pbix`](./HR%20Analytics.pbix)
-- [📄 View HR Dashboard (PDF)](./HR%20Dashboard.pdf)
+- [📄 View HR Dashboard (PDF)](./HR%20Analytics%20Dashboard%20PDF.pdf)
 
----
 
 ## 🚀 How to Run
 1. Create a MySQL database named `HR` and import the 6 CSV files using the table names listed above.
